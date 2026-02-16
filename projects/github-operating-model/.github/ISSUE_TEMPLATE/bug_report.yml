@@ -1,0 +1,19 @@
+
+name: Bug report
+description: Report a problem to help us improve
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened?
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options: [SEV-1, SEV-2, SEV-3]

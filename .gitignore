@@ -1,0 +1,10 @@
+
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Images/large files (keep links when possible)
+assets/*.png
+assets/*.jpg
+assets/*.gif

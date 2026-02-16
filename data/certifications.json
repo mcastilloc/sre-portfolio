@@ -1,0 +1,36 @@
+{
+  "oci_foundations": {
+    "provider": "Oracle",
+    "name": "Oracle Cloud Infrastructure – 2025 Certified Foundations Associate",
+    "issued": "2025-10-31",
+    "expires": "2027-10-31",
+    "verification": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=D15AB4D23F44D0BB687A825278D5777953230E6F30D3A6EC27E4BAD8C182F5D8"
+  },
+  "alura_foundation": {
+    "program": "ONE Tech Foundation G8 – Data Science",
+    "status": "1515/1515 completed",
+    "certificate": "https://app.aluracursos.com/user/marcelocastillo/program/26/certificate"
+  },
+  "alura_advanced": {
+    "program": "ONE Tech Advanced – OCI Foundations Path",
+    "status": "207/207 completed",
+    "certificate": "https://app.aluracursos.com/user/marcelocastillo/program/29/certificate"
+  },
+  "linux_devops": {
+    "course": "Linux para DevOps",
+    "hours": 36,
+    "certificate": "https://desafiosdev.s3.amazonaws.com/uploads/certification/image/2636/certificado-aprobacion-nodo-nodo-especialidad-linux-para-devops-2532(3).png"
+  },
+  "cf_github_bootcamp": {
+    "course": "Código Facilito — Bootcamp GitHub Foundations",
+    "completed": "2025-06-06",
+    "hours_weeks": "+16h · 12 weeks",
+    "certificate": "https://codigofacilito.com/certificates/e598dbb3-b92c-4490-9897-0ac56a01323a"
+  },
+  "cf_vscode_copilot": {
+    "course": "Código Facilito — VS Code & GitHub Copilot",
+    "completed": "2025-05-22",
+    "hours": "3h 21m",
+    "certificate": "https://codigofacilito.com/certificates/d322347e-2ead-4242-b99d-ea729b47639d"
+  }
+}
